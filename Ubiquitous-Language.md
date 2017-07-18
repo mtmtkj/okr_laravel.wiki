@@ -1,0 +1,15 @@
+
+- 目標: Objective
+- 成果: Key Result
+- 達成度: Fulfilment
+- 組織: Organization
+- チーム: Team
+- メンバー: Member
+- 個人: Individual
+- 入力期間: Input Period
+- 期間: Timeline
+- 達成進捗:　Fulfilment Progress
+- 目標保持者: Objective Owner
+- 達成進捗計算方式: Fulfilment Progress Calculation Method (仮)
+- 合算: Sum
+- 上書き: Overwrite
