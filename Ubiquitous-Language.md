@@ -4,6 +4,7 @@
 - 達成度: Fulfilment
 - 組織: Organization
 - チーム: Team
+- チーム管理者: Team Manager (仮)
 - メンバー: Member
 - 個人: Individual
 - 入力期間: Input Period
